@@ -1,14 +1,19 @@
-# Leitor-Arquivos-DIN
-Leitor de arquivos no formato .DIN desenvolvido na linguagem C.
+# Leitor de arquivos .DIN
 
-Recomendações para execução do programa:
+![C](https://img.shields.io/badge/C-informational?style=flat-square) ![GCC](https://img.shields.io/badge/GCC-informational?style=flat-square)
 
--- Os arquivos de entrada devem ser salvos com nomes sem espaços no mesmo diretório em que esse programa se encontra
+Programa em **C** (UFMS) que lê e interpreta arquivos no formato `.DIN`, avisando quando o arquivo está incorreto.
 
--- Para compilar o arquivo principal (Main.c) é necessário um compilador de linguagem C (GCC).
+## Como executar
+```bash
+gcc Main.c -o leitor
+./leitor
+```
+Salve os arquivos de entrada, com nomes sem espaços, na mesma pasta do programa. Há exemplos em `exemplos de arquivos .din/`, inclusive um arquivo propositalmente incorreto para testar o tratamento de erros.
 
--- Pode ser aberto também através dos arquivos executáveis (no formato .out) já fornecidos, sem a necessidade de um compilador. Em nossos testes, no Sistema Operacional Ubuntu, bastava abrir o diretório no terminal e executá-los com o comando "./nomedoarquivo".
+O relatório está em `Relatório do Trabalho.pdf`.
 
--- Estão sendo fornecidos também 5 arquivos de exemplo no formato DIN. O "exemplodado" foi o exemplo fornecido pelo professor Ricardo na descrição do trabalho. Os exemplos 1,2 e 3 são arquivos encontrados na internet. Por último, o "arquivoincorreto" foi criado para testar possíveis erros que um arquivo poderia possuir e como o programa se comportaria a eles, é interessante que ele seja aberto para perceber cada um dos casos que o programa poderá lidar e a saída que ser fornecida tratando cada uma das linhas.
+---
 
--- Ao executar o programa serão dadas novas instruções.
+Feito por **Gabriel Cardoso** · [LinkedIn](https://www.linkedin.com/in/gabriel-cardoso-b970a71a2)
+
